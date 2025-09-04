@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ToolRipple Kids · Story Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✨ ToolRipple Kids · Story Generator ✨</h1>
+    <p>Choose your options and create a magical story!</p>
+
+    <div class="selectors">
+      <label>Main Character:
+        <select id="character">
+          <option>Unicorn 🦄</option>
+          <option>Dragon 🐉</option>
+          <option>Robot 🤖</option>
+          <option>Princess 👑</option>
+          <option>Pirate ☠️</option>
+        </select>
+      </label>
+
+      <label>Setting:
+        <select id="setting">
+          <option>Castle 🏰</option>
+          <option>Space 🚀</option>
+          <option>Jungle 🌴</option>
+          <option>Ocean 🌊</option>
+          <option>City 🌆</option>
+        </select>
+      </label>
+
+      <label>Theme:
+        <select id="theme">
+          <option>Adventure</option>
+          <option>Friendship</option>
+          <option>Magic</option>
+          <option>Funny</option>
+        </select>
+      </label>
+    </div>
+
+    <button onclick="generateStory()">Generate My Story</button>
+    <div id="story"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
